@@ -35,5 +35,5 @@ Now that you have a running proxy, all you need to do is run your modified clien
   "version": "12.34.5678"
 }
 ```
-* The version specified in the package.json file must match the version of the client, not the version of the server. For example, some servers claim to use a 12.40 client, but it's actually a 12.00 client. You can easily verify the client version by running the client executable, going to settings/options, selecting Help/Misc->Help, and clicking the Info button.
+* The version specified in the package.json file must match the version of the client, not the version of the server. For example, some servers claim to use a 12.40 client, but it's actually a 12.00 client. You can easily verify the client version by running the client executable, going to settings/options, selecting Help/Misc->Help, and clicking the Info button. It is very important that the `version` in package.json matches that of the client executable because the proxy uses it to determine the correct protocol to use when parsing packets.
 * If you find an Open-Tibia server using an official 11.80+ client that the API does not work with, create an issue and I can look into it.

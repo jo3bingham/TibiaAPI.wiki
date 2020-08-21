@@ -72,7 +72,7 @@ client.Connection.SendToServer(manaSelf);
 The API takes care of everything else; turning the packet into a `NetworkMessage`, encrypting it, setting the correct sequence number, and sending it to the server.
 
 ## Altogether Now
-Let's take everything we've learned and create an auto-haste feature that we can enabled/disable with chat commands.
+Let's take everything we've learned and create an auto-haste feature that we can enable/disable with chat commands.
 ```csharp
 // First, we'll need to create our `Client` object and a boolean flag to determine if our auto-haste feature is enabled:
 var isAutoHasteEnabled = false;

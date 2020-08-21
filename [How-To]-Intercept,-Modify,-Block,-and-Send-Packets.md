@@ -75,8 +75,11 @@ The API takes care of everything else; turning the packet into a `NetworkMessage
 Let's take everything we've learned and create an auto-haste feature that we can enabled/disable with chat commands.
 ```csharp
 // First, we'll need to create our `Client` object and a boolean flag to determine if our auto-haste feature is enabled:
-using var client = new OXGaming.TibiaAPI.Client();
 var isAutoHasteEnabled = false;
+using var client = new OXGaming.TibiaAPI.Client();
+
+// Enable client packet modification so we can block `Text` client packets with our command identifier.
+client.Connection.IsClientPacketModificationEnabled = true;
 
 // Now let's create the `Talk` client packet we'll use to cast the haste spell:
 var hasteSpell = new OXGaming.TibiaAPI.Network.ClientPackets.Talk(client)

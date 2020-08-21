@@ -14,7 +14,7 @@ In order to create a recording (OXR), you need to configure your client to conne
 
 Next, run the `Record` app from your favorite command-line interface (Command Prompt, PowerShell, Terminal, etc.). There are various parameters you can pass on the command-line when running the `Record` app:
 * `--tibiadirectory=<path>` - This parameter will tell the `Client` object to look for the client version and .dat file from the specified path. This is useful if connecting to an Open-Tibia server. By default, it uses the default path of the official Tibia client on that operation system.
-* `-t=<path> - Shorthand for `--tibiadirectory`.
+* `-t=<path>` - Shorthand for `--tibiadirectory`.
 * `--port=<port>` - This parameter will tell the proxy to listen to login attempts on the specified port. Port 7171 is the default.
 * `-p=<port>` - Shorthand for `--port`.
 * `--login=<address>` - This parameter will tell the proxy to forward login data between the client and the specified web address. This is useful if connecting to an Open-Tibia server. The official login service web address is the default.
